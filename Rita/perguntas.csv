@@ -1,0 +1,41 @@
+frase,categoria
+Qual é o meu limite disponível?,limite
+Quero saber meu limite do cartão,limite
+Como vejo o limite disponível?,limite
+Quanto tenho de limite no cartão?,limite
+Preciso verificar meu limite,limite
+Quero ver minha fatura,fatura
+Como consultar a fatura?,fatura
+Onde vejo a fatura do cartão?,fatura
+Mostre minha fatura atual,fatura
+Como ver o valor da fatura?,fatura
+Quero bloquear meu cartão,bloqueio
+Como faço o bloqueio do cartão?,bloqueio
+Perdi meu cartão, preciso bloquear,bloqueio
+Meu cartão foi roubado, bloquear agora,bloqueio
+Bloquear cartão urgente,bloqueio
+Quero desbloquear meu cartão,desbloqueio
+Como faço o desbloqueio do cartão?,desbloqueio
+Meu cartão novo precisa desbloquear,desbloqueio
+Como ativar meu cartão?,desbloqueio
+Preciso liberar meu cartão para uso,desbloqueio
+Quero parcelar minha fatura,parcelamento
+Como faço parcelamento da fatura?,parcelamento
+Posso dividir o valor da fatura?,parcelamento
+Quero parcelar minha conta do cartão,parcelamento
+Como solicitar parcelamento?,parcelamento
+Qual a data de vencimento da minha fatura?,vencimento
+Quando vence minha fatura?,vencimento
+Quero saber o vencimento do boleto,vencimento
+Como consultar a data de vencimento?,vencimento
+Meu boleto vence quando?,vencimento
+Quero cancelar meu cartão,cancelamento
+Como faço o cancelamento do cartão?,cancelamento
+Desejo encerrar meu cartão,cancelamento
+Quero cancelar a conta do cartão,cancelamento
+Como pedir cancelamento?,cancelamento
+Esqueci minha senha,senha
+Quero criar uma nova senha,senha
+Como redefinir minha senha?,senha
+Preciso trocar minha senha,senha
+Não lembro a senha da minha conta,senha
